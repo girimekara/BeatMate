@@ -1,0 +1,596 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld Hz": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Hz"
+          }
+        }
+      }
+    },
+    "A4 calibration": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A4校正"
+          }
+        }
+      }
+    },
+    "About accuracy": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正確さについて"
+          }
+        }
+      }
+    },
+    "BPM": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BPM"
+          }
+        }
+      }
+    },
+    "BeatMate Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeatMate Pro"
+          }
+        }
+      }
+    },
+    "Clicks are scheduled on the audio timeline sample by sample, so the tempo does not drift or jitter. The first beat of each bar is accented and shown in green.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリック音はオーディオのタイムラインにサンプル単位でスケジュールされるため、テンポがずれたり揺れたりしません。各小節の1拍目はアクセント付きで、緑色に表示されます。"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        }
+      }
+    },
+    "Eighths": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8分"
+          }
+        }
+      }
+    },
+    "Everything in Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proの内容"
+          }
+        }
+      }
+    },
+    "Flat — raise": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低い — 上げる"
+          }
+        }
+      }
+    },
+    "Hear reference tone": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基準音を聞く"
+          }
+        }
+      }
+    },
+    "Hear reference tone plays the nearest note so you can tune by ear. The tuner pauses while it plays so it does not hear itself.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「基準音を聞く」を押すと最も近い音名の基準音が鳴り、耳で合わせられます。再生中はチューナーが自分の音を拾わないよう一時停止します。"
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプ"
+          }
+        }
+      }
+    },
+    "How to tune": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チューニングの方法"
+          }
+        }
+      }
+    },
+    "Hz": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hz"
+          }
+        }
+      }
+    },
+    "In tune": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合っています"
+          }
+        }
+      }
+    },
+    "Instrument preset": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "楽器プリセット"
+          }
+        }
+      }
+    },
+    "Instrument presets with string-by-string targets (guitar, bass, ukulele, violin)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "楽器プリセット弦別モード（ギター・ベース・ウクレレ・ヴァイオリン）"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語"
+          }
+        }
+      }
+    },
+    "Metronome": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メトロノーム"
+          }
+        }
+      }
+    },
+    "Metronome subdivisions: eighths, triplets, sixteenths": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メトロノーム細分（8分・3連・16分）"
+          }
+        }
+      }
+    },
+    "Microphone and privacy": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクとプライバシー"
+          }
+        }
+      }
+    },
+    "Microphone is off": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクがオフです"
+          }
+        }
+      }
+    },
+    "Octave": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オクターブ"
+          }
+        }
+      }
+    },
+    "One-time purchase. No subscription, ever.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "買い切りです。サブスクではありません。"
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を開く"
+          }
+        }
+      }
+    },
+    "Pitch detection works best with a single sustained note in a quiet room. Very low notes, heavy vibrato, and noisy rooms can make the reading jump; the displayed frequency is the median of recent readings to steady it.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音程検出は、静かな部屋で1音を伸ばしたときに最も安定します。非常に低い音、強いビブラート、騒がしい環境では表示が跳ねることがあります。表示周波数は直近の測定値の中央値で安定化しています。"
+          }
+        }
+      }
+    },
+    "Pitch history": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピッチ履歴"
+          }
+        }
+      }
+    },
+    "Pitch history graph for long-tone practice": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ロングトーン練習用のピッチ履歴グラフ"
+          }
+        }
+      }
+    },
+    "Play a note": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音を出してください"
+          }
+        }
+      }
+    },
+    "Play one note at a time, close to the phone. The needle shows how far you are from the nearest note in cents (100 cents = one semitone). Green within 5 cents means in tune.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スマホの近くで1音ずつ出してください。針は最も近い音名からのずれをセントで表示します（100セント＝半音）。5セント以内で緑になれば合っています。"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Pro is unlocked. Thank you!": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proはアンロック済みです。ありがとうございます！"
+          }
+        }
+      }
+    },
+    "Quarter": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4分"
+          }
+        }
+      }
+    },
+    "Restore Purchase": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "購入を復元"
+          }
+        }
+      }
+    },
+    "See pitch drift over time for long-tone practice": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ロングトーン練習で音程の推移を確認"
+          }
+        }
+      }
+    },
+    "Sharp — lower": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高い — 下げる"
+          }
+        }
+      }
+    },
+    "Sixteenths": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16分"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Stop tone": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基準音を止める"
+          }
+        }
+      }
+    },
+    "String-by-string targets for guitar, bass, ukulele, and violin": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ギター・ベース・ウクレレ・ヴァイオリンの弦別ターゲット表示"
+          }
+        }
+      }
+    },
+    "Subdivision": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "細分"
+          }
+        }
+      }
+    },
+    "Tap tempo": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップテンポ"
+          }
+        }
+      }
+    },
+    "Tap tempo: tap the button in time with the music and the BPM follows your taps.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップテンポ：音楽に合わせてボタンをタップすると、BPMがタップ間隔に追従します。"
+          }
+        }
+      }
+    },
+    "The Pro product is not available yet.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro商品はまだ利用できません。"
+          }
+        }
+      }
+    },
+    "The chromatic tuner, reference tones, basic metronome, and A4 calibration stay free forever. Pro unlocks the rest with one payment.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クロマチックチューナー、基準音、メトロノーム基本機能、A4校正は永久に無料です。Proは一度の支払いで残りをアンロックします。"
+          }
+        }
+      }
+    },
+    "The microphone is used only to detect pitch, on this device. Nothing is recorded, stored, or uploaded. The metronome and reference tones work without microphone permission.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクはこの端末内での音程検出にのみ使います。録音・保存・アップロードは一切しません。メトロノームと基準音はマイク権限なしで使えます。"
+          }
+        }
+      }
+    },
+    "The tuner needs the microphone to detect pitch. Audio is processed on this device only and is never recorded or uploaded. The metronome and reference tones work without it.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チューナーは音程検出にマイクが必要です。音声はこの端末内でのみ処理され、録音やアップロードは一切されません。メトロノームと基準音はマイクなしで使えます。"
+          }
+        }
+      }
+    },
+    "Time signature": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拍子"
+          }
+        }
+      }
+    },
+    "Tone": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基準音"
+          }
+        }
+      }
+    },
+    "Tones follow the A4 calibration set in the Tuner tab (%lld Hz). Tap a playing note again to stop it.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基準音はチューナータブのA4校正（%lld Hz）に連動します。再生中の音をもう一度タップすると止まります。"
+          }
+        }
+      }
+    },
+    "Transposition": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移調"
+          }
+        }
+      }
+    },
+    "Triplets": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3連"
+          }
+        }
+      }
+    },
+    "Tuner": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チューナー"
+          }
+        }
+      }
+    },
+    "Unlock Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proをアンロック"
+          }
+        }
+      }
+    },
+    "Unlock instrument presets, subdivisions, and pitch history": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "楽器プリセット・細分・ピッチ履歴をアンロック"
+          }
+        }
+      }
+    },
+    "Use A4 calibration to match your ensemble (440 Hz is standard; many orchestras use 442 Hz). Transposition changes only the written note name shown, for B♭, E♭, and F instruments.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A4校正で合奏の基準に合わせてください（標準は440Hz、オーケストラでは442Hzも多いです）。移調はB♭管・E♭管・F管向けに、表示される記譜音名だけを切り替えます。"
+          }
+        }
+      }
+    },
+    "cents": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "セント"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,44 @@
+# Codemagic CI - BeatMate build check (no Mac required)
+# Free plan: 500 macOS M2 minutes/month (1 user). Build only, no signing / no release.
+workflows:
+  ios-build-check:
+    name: BeatMate iOS Build Check
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Show Xcode and project info
+        script: |
+          xcodebuild -version
+          xcodebuild -list -project BeatMate.xcodeproj
+      - name: Restore provisional app icon if missing
+        script: |
+          # Binary assets cannot ride the GitHub snapshot push, so the
+          # icon is stored as base64 text in ci/ and restored here.
+          # Existing files are never overwritten.
+          python3 - <<'PYEOF'
+          import base64, pathlib
+          assets = {
+              "ci/AppIcon-1024.png.b64":
+                  "BeatMate/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+          }
+          for source, target in assets.items():
+              target_path = pathlib.Path(target)
+              if not target_path.exists():
+                  target_path.parent.mkdir(parents=True, exist_ok=True)
+                  target_path.write_bytes(
+                      base64.b64decode(pathlib.Path(source).read_text()))
+                  print("restored", target)
+          PYEOF
+      - name: Build for iOS Simulator (unsigned)
+        script: |
+          xcodebuild build \
+            -project BeatMate.xcodeproj \
+            -scheme BeatMate \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO
+    artifacts:
+      - build/**/*.app
+      - /tmp/xcodebuild_logs/*.log

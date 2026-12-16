@@ -1,0 +1,16 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSMicrophoneUsageDescription": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BeatMateはチューナーの音程検出にマイクを使います。音声はこの端末内でのみ処理され、録音やアップロードは一切されません。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
